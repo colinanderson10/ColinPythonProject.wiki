@@ -17,4 +17,4 @@ To run the code:
 
 ## Output
 
-With Docker installed, the code will output plots and tables. The main result is Models Table.html which shows the accuracy of each models used to predict baseball outcomes.
+With Docker installed, the code will output plots and tables to a new folder named results in the directory. The main result is Models Table.html which shows the accuracy of each models used to predict baseball outcomes.
