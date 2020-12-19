@@ -8,8 +8,8 @@ The goal of this project is to demonstrate technical proficiency as well as crea
 
 To run the code:
 
-1: Download the repo
-2. Navigate to the directory
+1: Download the repo <br>
+2. Navigate to the directory <br>
 3. Run the shell script: Final.sh
 
 With Docker installed, everything should run smoothly and output resulting plots and tables
