@@ -4,6 +4,8 @@ Here I will describe the process by which I gather, process, and model data to t
 
 The goal of this project is to demonstrate technical proficiency as well as create a model that will predict winners of baseball games better than simple heuristics. For example, in the data I use, the home team wins 54% of the time.
 
+Follow the links on the side-bar for in-depth descriptions of the process.
+
 ## Run the code!
 
 To run the code:
@@ -12,4 +14,6 @@ To run the code:
 2. Navigate to the directory <br>
 3. Run the shell script: Final.sh
 
-With Docker installed, everything should run smoothly and output resulting plots and tables
+## Output
+
+With Docker installed, the code will output plots and tables. The main result is "Models Table.html" which shows the accuracy of each models used to predict baseball outcomes.
