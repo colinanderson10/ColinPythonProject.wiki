@@ -1,4 +1,4 @@
-#  Welcome to my Baseball Prediction Wiki!
+> > #  Welcome to my Baseball Prediction Wiki!
 
 Here I will describe the process by which I gather, process, and model data to try and predict the outcome of baseball games.
 
@@ -16,4 +16,4 @@ To run the code:
 
 ## Output
 
-With Docker installed, the code will output plots and tables. The main result is <Models Table.html> which shows the accuracy of each models used to predict baseball outcomes.
+With Docker installed, the code will output plots and tables. The main result is Models Table.html which shows the accuracy of each models used to predict baseball outcomes.
