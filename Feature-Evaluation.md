@@ -1,4 +1,4 @@
-During the feature creation process, 372 features were created. It is important to go through them and see how well they perform in predicting if a team will win a game. In order to do this, I calculated three tests to evaluate how well the features perform.
+During the feature creation process, 372 features were created. It is important to go through them and see how well they perform in predicting if a team will win a game. In order to do this, I conducted three tests to evaluate how well the features perform.
 
 1. Logistic Regression <br>
 2. Difference in Mean of Response <br>
@@ -18,7 +18,7 @@ This results in a t-score, a p-value, and a regression plot. When looking at the
 
 ## Difference in Mean of Response
 
-The Difference in Mean of Response is a measure of the difference in the mean of the response variable for different subsets of the predictor. In the plot below the green line shows the total population mean, the blue bars shows the number of instances of the predictor variable within each equally spaced bin, and the red line shows the mean of the response variable within each binned subsample of the predictor variable. Again a steep red line indicates a strong predictive relationship between the predictor and the response. It is important to focus on the areas of the plot with more observations. In the below plot, the bulk of the observations are between 3.5 and 6 run and the mean of the bins in this range changes drastically, indicating a strong predictor.
+The Difference in Mean of Response is a measure of the difference in the mean of the response variable for different subsets of the predictor. In the plot below the green line shows the total population mean of the response variable, the blue bars shows the number of instances of the predictor variable within each equally spaced bin, and the red line shows the mean of the response variable within each binned subsample of the predictor variable. Again, a steep red line indicates a strong predictive relationship between the predictor and the response. It is important to focus on the areas of the plot with more observations. In the below plot, the bulk of the observations are between 3.5 and 6 run and the mean of the bins in this range changes drastically, indicating a strong predictor.
 
 ![](https://lh3.googleusercontent.com/SmgjptCE3kKe6GRIxyF8OMqnCzYwbknJog9rTOiuMeuCAo7ltSaBS_VnWt36MnAMKDFrmEofNOj40OmR2KpynFjKPY9iyG92_q0xw9lDsQ-8H2JlG_rF57WwAWasTN8JtdVpoehXvw=w2400)
 
