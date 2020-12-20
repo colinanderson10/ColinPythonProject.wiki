@@ -5,7 +5,7 @@ During the feature creation process, 372 features were created. It is important 
 3. Random Forest Importance <br>
 
 The resulting statistics and plots are included in the table, "Results Table" when the code is run. A snippet of the table is below:
-![](https://photos.app.goo.gl/JSSUQpuFXZRLmTBY8)
+![](https://lh3.googleusercontent.com/J94RfPsDngYCJUPrqiHfzEo423MIG-CIKh2wawfcxujHIlupbCgZ4h-XSkbgy8ovLcw12atuoJV0_OcOu-x17uU0R4RlmO_pwdgG5gAFDGt3__NnBdOVQFn6vQ9kx9h8CEY7g46tYw=w2400)
 
 ## Logistic Regression <br>
 
