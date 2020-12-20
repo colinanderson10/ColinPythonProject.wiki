@@ -4,7 +4,7 @@ During the feature creation process, 372 features were created. It is important 
 2. Difference in Mean of Response <br>
 3. Random Forest Importance <br>
 
-The resulting statistics and plots are included in the table, "Results Table" when the code is run. A snippet of the table is below:
+These metrics can be used to select out weak predictors. Features that are not good predictors may end up reducing the accuracy of the prediction. The resulting statistics and plots are included in the table, "Results Table" when the code is run. A snippet of the table is below:
 ![](https://lh3.googleusercontent.com/J94RfPsDngYCJUPrqiHfzEo423MIG-CIKh2wawfcxujHIlupbCgZ4h-XSkbgy8ovLcw12atuoJV0_OcOu-x17uU0R4RlmO_pwdgG5gAFDGt3__NnBdOVQFn6vQ9kx9h8CEY7g46tYw=w2400)
 
 ## Logistic Regression <br>
@@ -25,7 +25,3 @@ The Difference in Mean of Response is a measure of the difference in the mean of
 ## Random Forest Importance
 
 Finally, a random forest classifier uses all of the created variables to predict the outcome of the game. The classifier creates weights for each variable, the higher the number, the more weight that variable has in the prediction. Higher random forest importance metrics indicate stronger predictors.
-
-
-
-These metrics can be used to select out weak predictors. Features that are not good predictors may reduce the accuracy of the final model.
