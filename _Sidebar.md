@@ -6,4 +6,4 @@
 
 
 ## Extra 
-[List of All Features Used](https://github.com/colinanderson10/ColinPythonProject/wiki/All-Features-Used)
+[List of Every Features Used](https://github.com/colinanderson10/ColinPythonProject/wiki/All-Features-Used)
