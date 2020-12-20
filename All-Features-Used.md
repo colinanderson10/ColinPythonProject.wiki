@@ -1,0 +1,1 @@
+1. Home Team Wins (1 if home team wins, 0 if not)
