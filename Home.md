@@ -11,7 +11,7 @@ Follow the links on the side-bar for in-depth descriptions of the process.
 
 To run the code:
 
-1: Download the repo <br>
+1: Download the repository <br>
 2. Navigate to the directory <br>
 3. Run the shell script: Final.sh
 
