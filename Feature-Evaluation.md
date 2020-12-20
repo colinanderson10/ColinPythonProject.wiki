@@ -21,3 +21,11 @@ This results in a t-score, a p-value, and a regression plot. When looking at the
 The Difference in Mean of Response is a measure of the difference in the mean of the response variable for different subsets of the predictor. In the plot below the green line shows the total population mean, the blue bars shows the number of instances of the predictor variable within each equally spaced bin, and the red line shows the mean of the response variable within each binned subsample of the predictor variable. Again a steep red line indicates a strong predictive relationship between the predictor and the response. It is important to focus on the areas of the plot with more observations. In the below plot, the bulk of the observations are between 3.5 and 6 run and the mean of the bins in this range changes drastically, indicating a strong predictor.
 
 ![](https://lh3.googleusercontent.com/SmgjptCE3kKe6GRIxyF8OMqnCzYwbknJog9rTOiuMeuCAo7ltSaBS_VnWt36MnAMKDFrmEofNOj40OmR2KpynFjKPY9iyG92_q0xw9lDsQ-8H2JlG_rF57WwAWasTN8JtdVpoehXvw=w2400)
+
+## Random Forest Importance
+
+Finally, a random forest classifier uses all of the created variables to predict the outcome of the game. The classifier creates weights for each variable, the higher the number, the more weight that variable has in the prediction. Higher random forest importance metrics indicate stronger predictors.
+
+
+
+These metrics can be used to select out weak predictors. Features that are not good predictors may reduce the accuracy of the final model.
