@@ -40,4 +40,4 @@ I include all time and recent performance of the starting pitcher, and all time 
 Lastly, I include features that describe overall team performance such as the team’s recent win percentage and the avg amount of runs a team scores against the opposing team.
 
 
-A full list of the features I created is available HERERERE
+A full list of the features I created is available [here.](https://github.com/colinanderson10/ColinPythonProject/wiki/All-Features-Used)
