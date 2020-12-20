@@ -1,1 +1,1 @@
-jkljlkj
+During the feature collection process, 372 features were created.
