@@ -1,1 +1,1 @@
-During the feature collection process, 372 features were created.
+During the feature creation process, 372 features were created. It is important to go through them and see how well they perform in predicting if a team will win a game
